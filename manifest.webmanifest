@@ -1,0 +1,15 @@
+{
+  "name": "T2C - Time 2 Chat",
+  "short_name": "T2C",
+  "description": "Chat with your friends: messages, calls, groups and games.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffbf8a",
+  "theme_color": "#1a0f2e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
