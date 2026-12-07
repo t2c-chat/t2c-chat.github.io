@@ -264,7 +264,7 @@ body.dnd #stgb::after{content:' 🌙'}
 .dot.num{width:auto;min-width:20px;height:20px;border-radius:10px;padding:0 6px;font-size:12px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center}
 #prb{display:none;position:fixed;left:50%;transform:translateX(-50%);top:10px;z-index:9998;background:var(--ac);color:#fff;border-radius:999px;padding:8px 10px 8px 18px;gap:10px;align-items:center;box-shadow:0 4px 16px #0006;font-weight:600;max-width:94vw}#prb button{border:0;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;background:#fff;color:#111}#prb button#prbx{background:transparent;color:#fff;padding:6px 8px}
 #tabs button{white-space:nowrap;font-size:13px;padding-left:4px;padding-right:4px}#cfil,#pfil{display:flex;gap:6px;padding:8px 14px 2px}#cfil button,#pfil button{flex:1;border:1px solid var(--bd);background:var(--p2);color:var(--mu);border-radius:999px;padding:6px 4px;font-size:12px;font-weight:600;cursor:pointer}#cfil button.on,#pfil button.on{background:var(--ac);border-color:var(--ac);color:#fff}
-#chrow{display:flex;gap:6px;padding:0 14px}#chrow .big{flex:1;padding:9px 4px;font-size:13px}#ncnt,#tchats[data-n]:not([data-n=""])::after{min-width:16px;padding:0 4px;margin-left:4px;border-radius:8px;background:var(--gr);color:#fff;font-size:11px;line-height:16px;text-align:center}#tchats[data-n]:not([data-n=""])::after{content:attr(data-n);display:inline-block}#mmenu button:disabled{display:none}.stsec{border:1px solid var(--bd);border-radius:12px;margin:8px 0}.stsec>summary{cursor:pointer;padding:12px 14px;font-weight:700;font-size:14px;list-style:none;display:flex;align-items:center}.stsec>summary::-webkit-details-marker{display:none}.stsec>summary::after{content:'▸';margin-left:auto;color:var(--mu)}.stsec[open]>summary::after{content:'▾'}.stsec>.body{padding:0 12px 10px}.stsec .big.alt{margin:6px 0;font-size:14px;padding:10px}
+#chrow{display:flex;gap:6px;padding:0 14px}#chrow .big{flex:1;padding:9px 4px;font-size:13px}#ncnt,#tchats[data-n]:not([data-n=""])::after{min-width:16px;padding:0 4px;margin-left:4px;border-radius:8px;background:var(--gr);color:#fff;font-size:11px;line-height:16px;text-align:center}#tchats[data-n]:not([data-n=""])::after{content:attr(data-n);display:inline-block}#burger[data-n]:not([data-n=""])::after{content:attr(data-n);display:inline-block;min-width:16px;padding:0 4px;margin-left:4px;border-radius:8px;background:var(--gr);color:#fff;font-size:11px;line-height:16px;text-align:center}#mmenu button:disabled{display:none}.stsec{border:1px solid var(--bd);border-radius:12px;margin:8px 0}.stsec>summary{cursor:pointer;padding:12px 14px;font-weight:700;font-size:14px;list-style:none;display:flex;align-items:center}.stsec>summary::-webkit-details-marker{display:none}.stsec>summary::after{content:'▸';margin-left:auto;color:var(--mu)}.stsec[open]>summary::after{content:'▾'}.stsec>.body{padding:0 12px 10px}.stsec .big.alt{margin:6px 0;font-size:14px;padding:10px}
 .adsec{border:1px solid var(--bd);border-radius:12px;margin:8px 12px;background:var(--p2)}.adsec>summary{cursor:pointer;padding:11px 14px;font-weight:700;font-size:14px;list-style:none;display:flex;align-items:center;gap:8px}.adsec>summary::-webkit-details-marker{display:none}.adsec>summary::after{content:'▸';margin-left:auto;color:var(--mu)}.adsec[open]>summary::after{content:'▾'}.adsec .cn{background:var(--ac);color:#fff;border-radius:999px;font-size:11px;padding:1px 8px}.adsec .cn:empty{display:none}.adsec>div.body{padding:0 12px 12px}
 #bdbar{padding:0 14px}#bdbar .bd{display:flex;gap:8px;align-items:center;background:linear-gradient(90deg,#ff7eb3aa,#ffb86caa);color:#fff;border-radius:12px;padding:9px 12px;margin:8px 0;font-size:14px}#bdbar .bd span{flex:1}#bdbar .bd button{background:#0004;color:#fff;border:0;border-radius:8px;padding:6px 10px;cursor:pointer;font-weight:700}
 .locc{border:1px solid var(--bd);background:var(--p2);border-radius:12px;padding:10px 12px;min-width:190px}.locc a{color:var(--hi);font-weight:700}.locc.old{opacity:.6}
@@ -288,7 +288,7 @@ body.dnd #stgb::after{content:' 🌙'}
 </style><script>try{if(localStorage.getItem('t2c_fid'))document.documentElement.className+=' fidon'}catch(e){}</script></head><body>
 <div id="app">
 <aside id="side">
- <div id="me"><div class="av" id="av" title="Change your profile picture">?</div><div id="mn"><b id="mdisp">-</b><span id="muser">@</span><span id="strk" style="display:none;font-size:11px;margin-left:6px"></span><span id="mver" style="display:block;font-size:10px;opacity:.65">version 65</span></div><div id="mbt"><button class="sm" data-l="Games" id="sgb" title="Solo games to play by yourself">🕹</button><button class="sm" data-l="Safe" id="safeb" title="My safe (saved passwords)">🔐</button><button class="sm" data-l="Badges" id="bdgb" title="My streak and badges">🏅</button><button class="sm" data-l="Settings" id="stgb" title="Settings (colours, sounds)">⚙️</button><button class="sm" data-l="Shield" id="shdb" title="Admin shield: data usage, group chats and messages" style="display:none">🛡</button></div></div>
+ <div id="me"><div class="av" id="av" title="Change your profile picture">?</div><div id="mn"><b id="mdisp">-</b><span id="muser">@</span><span id="strk" style="display:none;font-size:11px;margin-left:6px"></span><span id="mver" style="display:block;font-size:10px;opacity:.65">version 66</span></div><div id="mbt"><button class="sm" data-l="Games" id="sgb" title="Solo games to play by yourself">🕹</button><button class="sm" data-l="Safe" id="safeb" title="My safe (saved passwords)">🔐</button><button class="sm" data-l="Badges" id="bdgb" title="My streak and badges">🏅</button><button class="sm" data-l="Settings" id="stgb" title="Settings (colours, sounds)">⚙️</button><button class="sm" data-l="Shield" id="shdb" title="Admin shield: data usage, group chats and messages" style="display:none">🛡</button></div></div>
  <div id="tabs"><button id="tchats" class="on">Chats</button><button id="tpeople">People</button><button id="tposts">📸 Posts</button><button id="tpin">📌 Pinned</button><button id="tadm" style="display:none">Admin</button></div>
  <div class="pane" id="pchats"><div id="bdbar"></div><div style="padding:10px 14px 0"><input id="gsq" placeholder="🔍 Search all your chats" autocomplete="off" style="width:100%;margin-bottom:8px"><div id="gres" style="display:none"></div></div><div id="chrow"><button id="newgrp" type="button" class="big alt">👥 New group</button><button class="big alt" id="nbtn" type="button" title="Missed calls">🔔 Missed calls<span id="ncnt" style="display:none"></span></button></div><div id="cfil"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="unread">Unread</button><button type="button" data-f="groups">Groups</button><button type="button" data-f="dms">People</button></div><p class="hint" id="nochats">No chats yet. Open the People tab and search for a friend's username.</p><div id="chatlist"></div></div>
  <div class="pane" id="ppin" style="display:none"><div id="pfil"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="pin">📌 Pinned</button><button type="button" data-f="star">⭐ Starred</button></div><div id="pinl" style="padding:10px 14px"><div id="pinp"></div><div id="pins"></div></div></div>
@@ -409,7 +409,7 @@ body.dnd #stgb::after{content:' 🌙'}
 <div id="gbox" style="display:none;margin-top:10px"><button class="big alt" id="gbtn" type="button">👤 Continue as guest</button><div id="gform" style="display:none"><label>Your name (what friends see)<input id="gname" maxlength="20" placeholder="Your name" autocomplete="off"></label><button class="big" id="ggo" type="button" style="margin-top:8px">Enter T2C as a guest</button><p style="font-size:12px;color:var(--mu);margin:6px 0 0">No username or password. You get a guest code that saves your account, so you can come back to it any time.</p></div></div>
 <p style="text-align:center;font-size:13px;margin:8px 0 0" id="lfwrap"><a href="#" id="lforgot">🔑 Ask admin for password</a></p>
 <div id="gcbox" style="text-align:center;font-size:13px;margin:6px 0 0"><button class="big" id="gcont" type="button" style="display:none;margin-bottom:8px">Continue as my guest account</button><a href="#" id="gcl">Have a guest code?</a><div id="gcf" style="display:none;text-align:left"><label>Your guest code<input id="gcin" maxlength="80" autocapitalize="off" autocomplete="off" placeholder="guest_xxxxxxxx.xxxxxxxxxxxx"></label><button class="big" id="gcgo" type="button" style="margin-top:8px">Log in with my guest code</button></div></div>
-<p style="text-align:center;font-size:11px;color:var(--mu);margin:10px 0 0">version 65 · <a href="#" id="hwl" style="color:var(--hi)">How to use T2C</a> · <a href="#" id="lcfg" style="color:var(--hi)">server settings</a></p><p style="text-align:center;font-size:13px;margin:6px 0 0"><a href="#" id="lswap">New here? Create an account</a></p></div></div>
+<p style="text-align:center;font-size:11px;color:var(--mu);margin:10px 0 0">version 66 · <a href="#" id="hwl" style="color:var(--hi)">How to use T2C</a> · <a href="#" id="lcfg" style="color:var(--hi)">server settings</a></p><p style="text-align:center;font-size:13px;margin:6px 0 0"><a href="#" id="lswap">New here? Create an account</a></p></div></div>
 <div id="setup" style="display:none;position:fixed;inset:0;background:var(--bg);z-index:90;align-items:center;justify-content:center;padding:14px;overflow:auto"><div style="background:var(--p);border:1px solid var(--bd);border-radius:16px;padding:20px;width:min(440px,100%)">
 <h2 style="margin:0 0 6px">Connect your chat server</h2><p style="margin:0 0 8px;font-size:13px;color:var(--mu)">Open your <b>chat Supabase project</b> &rarr; <b>Project Settings</b> (gear) &rarr; <b>API</b>. Copy the <b>Project URL</b> and the <b>anon public</b> key (the one that starts with <code>eyJ</code>) and paste them here. You only do this once.</p>
 <label style="display:block;font-size:12px;font-weight:700;color:var(--mu);margin-top:8px">Project URL<input id="cfu" placeholder="https://xxxxxxxx.supabase.co" autocapitalize="off" autocomplete="off" style="display:block;width:100%;margin-top:3px"></label>
@@ -672,7 +672,7 @@ function savePw(){pwe('');var cur=$('pw0').value,n1=$('pw1').value,n2=$('pw2').v
       if(u.error)return pwe(friendly(u.error));
       pwe('Password changed!',true);setTimeout(function(){$('pwd').style.display='none'},1300)})}).catch(function(e){$('pwgo').disabled=false;pwe(friendly(e))})}
 $('pwgo').onclick=savePw;['pw0','pw1','pw2'].forEach(function(i){$(i).addEventListener('keydown',function(e){if(e.key==='Enter')savePw()})});
-$('out').onclick=function(){if(GUEST&&!lsGet('t2c_gcode','')&&!confirm(lsGet('t2c_gcode','')?'You are a guest. To get back into this account you need your guest code (Cancel, then open ⚙️ Settings, Account and help, to see and copy it).\n\nLog out anyway?':'You are a guest. If you log out, this guest account and its chats are gone for good. Press Cancel, then open ⚙️ Settings, Account and help, to save it first.\n\nLog out anyway?'))return;GUEST=false;BAN=null;banUi();vLock();$('sf').style.display='none';endCall(true);gcEnd();notifs=[];nfMax=-1;nfBadge();clearReply();if(rch&&sb)try{sb.removeChannel(rch)}catch(e){}rch=null;if(cch&&sb)try{sb.removeChannel(cch)}catch(e){}cch=null;if(pollT&&pollT!==-1)clearInterval(pollT);pollT=null;lastSig=lastMsg=lastGMsg=0;seenS={};seenM={};seenG={};groups=[];onl={};reacts={};gnames={};photos={};photoTried={};gusers={};sts={};stsTried={};$('typ').style.display='none';pushDetach().then(function(){try{sb.auth.signOut()}catch(e){}});ME=null;peer=null;msgs=[];inbox=[];showChat();$('chatlist').innerHTML='';$('login').style.display='flex';try{lshow('in')}catch(e){}lshow('in')};
+$('out').onclick=function(){if(GUEST&&!lsGet('t2c_gcode','')&&!confirm(lsGet('t2c_gcode','')?'You are a guest. To get back into this account you need your guest code (Cancel, then open ⚙️ Settings, Account and help, to see and copy it).\n\nLog out anyway?':'You are a guest. If you log out, this guest account and its chats are gone for good. Press Cancel, then open ⚙️ Settings, Account and help, to save it first.\n\nLog out anyway?'))return;GUEST=false;BAN=null;banUi();vLock();$('sf').style.display='none';endCall(true);gcEnd();notifs=[];nfMax=-1;nfBadge();unseenBadge(0);clearReply();if(rch&&sb)try{sb.removeChannel(rch)}catch(e){}rch=null;if(cch&&sb)try{sb.removeChannel(cch)}catch(e){}cch=null;if(pollT&&pollT!==-1)clearInterval(pollT);pollT=null;lastSig=lastMsg=lastGMsg=0;seenS={};seenM={};seenG={};groups=[];onl={};reacts={};gnames={};photos={};photoTried={};gusers={};sts={};stsTried={};$('typ').style.display='none';pushDetach().then(function(){try{sb.auth.signOut()}catch(e){}});ME=null;peer=null;msgs=[];inbox=[];showChat();$('chatlist').innerHTML='';$('login').style.display='flex';try{lshow('in')}catch(e){}lshow('in')};
 /* ---------------- sidebar ---------------- */
 function tab(w){['chats','people','adm','posts','pin'].forEach(function(k){var b={chats:'tchats',people:'tpeople',adm:'tadm',posts:'tposts',pin:'tpin'}[k],p={chats:'pchats',people:'ppeople',adm:'adm',posts:'pchats',pin:'ppin'}[k];$(b).className=k===w?'on':'';if(k!=='posts')$(p).style.display=k===w?'block':'none'});if(w==='posts'){$('pchats').style.display='block'}if(w==='posts'){if(typeof pvOpen==='function')pvOpen()}else if(typeof pvShow==='function')pvShow(false);if(w==='adm')loadAdmin();if(w==='pin'){drawPins();drawStars()}if(w==='chats')loadInbox()}
 $('tchats').onclick=function(){tab('chats')};$('tpeople').onclick=function(){tab('people');$('q').focus()};$('tadm').onclick=function(){tab('adm')};$('tpin').onclick=function(){tab('pin')};
@@ -691,10 +691,25 @@ function pinKey(){return 't2c_pin_'+(ME?ME.id:'')}function archKey(){return 't2c
 function pinMap(){try{return JSON.parse(lsGet(pinKey(),'{}'))}catch(e){return{}}}
 function archMap(){try{return JSON.parse(lsGet(archKey(),'{}'))}catch(e){return{}}}
 var UNC={},UNQ={};
-function uncFor(id,isG,t,rt){var k=t+':'+rt,u=UNC[id];if(u&&u.k===k)return u.n;if(UNQ[id]===k)return u&&u.n;UNQ[id]=k;var iso=new Date(rt||0).toISOString();
+function uncFor(id,isG,t,rt){var k=t+':'+rt,u=UNC[id],old=u&&u.rt===rt?u.n:undefined;if(u&&u.k===k)return u.n;if(UNQ[id]===k)return old;UNQ[id]=k;var iso=new Date(rt||0).toISOString();
   var q=isG?sb.from('cc_group_messages').select('id',{count:'exact',head:true}).eq('group_id',id).neq('from_id',ME.id).gt('created_at',iso).is('deleted_at',null):sb.from('cc_messages').select('id',{count:'exact',head:true}).eq('from_id',id).eq('to_id',ME.id).gt('created_at',iso).is('deleted_at',null);
-  Promise.resolve(q).then(function(r){if(r.error||typeof r.count!=='number')return;UNC[id]={k:k,n:r.count};clearTimeout(uncT);uncT=setTimeout(drawInbox,150)}).catch(function(){});return u&&u.n}
+  Promise.resolve(q).then(function(r){if(r.error||typeof r.count!=='number')return;UNC[id]={k:k,rt:rt,n:r.count};clearTimeout(uncT);uncT=setTimeout(drawInbox,150)}).catch(function(){});return old}
 var uncT=null;
+function unseenBadge(n){var v=n>0?(n>999?'999+':String(n)):'',say=v?v+' unseen message'+(n===1?'':'s'):'';['tchats','burger'].forEach(function(i){$(i).dataset.n=v;$(i).title=say})}
+/* a message counts as looked at once it has been on screen for 2 seconds */
+var seenAt={},seenFor=null;
+function lookTick(){var log=$('log');if(!ME||!peer||document.hidden||!document.hasFocus()||!log.getClientRects().length){seenAt={};return}
+  if(seenFor!==peer.id){seenFor=peer.id;seenAt={}}
+  var R=log.getBoundingClientRect(),els=log.querySelectorAll('.m[data-id]'),now=Date.now(),still={},best=-1;
+  for(var i=els.length-1;i>=0;i--){var r=els[i].getBoundingClientRect(),top=Math.max(r.top,R.top),bot=Math.min(r.bottom,R.bottom);
+    if(bot-top<Math.min(r.height,R.height)*.6){if(r.bottom<R.top)break;continue}
+    var hit=document.elementFromPoint(r.left+r.width/2,(top+bot)/2);if(!hit||!log.contains(hit))continue;   /* something is covering it */
+    var id=els[i].dataset.id;still[id]=seenAt[id]||now;if(best<0&&now-still[id]>=2000)best=i}
+  seenAt=still;if(best<0)return;
+  var upTo=0,want=els[best].dataset.id,last=best===els.length-1;
+  msgs.forEach(function(m){if(last||String(m.id)===want){var t=new Date(m.created_at).getTime()+1;if(t>upTo)upTo=t}});
+  var rm=readMap();if(upTo>(rm[peer.id]||0)){rm[peer.id]=upTo;lsSet(readKey(),JSON.stringify(rm));drawInbox()}}
+setInterval(lookTick,250);
 function drawInbox(){var box=$('chatlist');box.innerHTML='';var rm=readMap();var all=[];
   inbox.forEach(function(c){all.push({t:new Date(c.last_at).getTime(),c:c,id:c.other_id})});groups.forEach(function(g){all.push({t:new Date(g.last_at).getTime(),g:g,id:g.id})});
   var pm=pinMap(),am=archMap(),chg=false,CF=lsGet('t2c_cfil','all'),nUn=0;
@@ -702,15 +717,16 @@ function drawInbox(){var box=$('chatlist');box.innerHTML='';var rm=readMap();var
   var arch=all.filter(function(e){return am[e.id]}),act=all.filter(function(e){return !am[e.id]});
   var list=showArch?arch:act;list.sort(function(a,b){var pa=!showArch&&pm[a.id]?1:0,pb=!showArch&&pm[b.id]?1:0;return pb-pa||b.t-a.t});
   if(showArch){var bk=row('Back to chats','',function(){showArch=false;drawInbox()},false,false,null,'←');box.appendChild(bk)}
-  list.forEach(function(e){var el,nm;if(e.c){var c=e.c;nm=c.display_name||c.username;var unread=!c.last_from_me&&e.t>(rm[c.other_id]||0)&&!(peer&&peer.id===c.other_id);
+  list.forEach(function(e){var el,nm;if(e.c){var c=e.c;nm=c.display_name||c.username;var unread=!c.last_from_me&&e.t>(rm[c.other_id]||0);
       el=row(nm,(c.last_from_me?'You: ':'')+pretty(c.last_body||''),function(){openChat({id:c.other_id,username:c.username,display:c.display_name||c.username,avatar:c.avatar})},unread,peer&&peer.id===c.other_id,c.other_id)}
-    else{var g=e.g;nm=g.name;var unread=!g.last_from_me&&!!g.last_body&&e.t>(rm[g.id]||0)&&!(peer&&peer.id===g.id);
+    else{var g=e.g;nm=g.name;var unread=!g.last_from_me&&!!g.last_body&&e.t>(rm[g.id]||0);
       el=row(g.name,g.last_body?((g.last_from_me?'You':(g.last_from||'Someone'))+': '+pretty(g.last_body)):g.member_count+' members',function(){openGroup(g)},unread,peer&&peer.id===g.id,g.id,'👥')}
     if(unread&&!showArch)nUn++;if(!showArch&&((CF==='unread'&&!unread)||(CF==='groups'&&!e.g)||(CF==='dms'&&!e.c)))return;
     if(unread){var dt=el.querySelector('.dot');var cn=uncFor(e.id,!!e.g,e.t,rm[e.id]||0);if(dt&&cn>0){dt.className='dot num';dt.textContent=cn>99?'99+':String(cn);dt.title=cn+' unseen message'+(cn===1?'':'s')}}
     if(!showArch&&pm[e.id]){var bb=el.querySelector('b');if(bb)bb.textContent='📌 '+bb.textContent}
     chatMenuWire(el,e.id,nm);box.appendChild(el)});
   if(!showArch&&CF!=='all'&&!box.children.length&&act.length){var nh=document.createElement('p');nh.className='hint';nh.style.padding='8px 14px';nh.textContent=CF==='unread'?'Nothing unread. You are all caught up!':CF==='groups'?'No group chats yet.':'No one-to-one chats yet.';box.appendChild(nh)}
+  var tot=0;act.forEach(function(e){var x=e.c||e.g,r0=rm[e.id]||0;if(x.last_from_me||(e.g&&!x.last_body)||!(e.t>r0))return;var n=uncFor(e.id,!!e.g,e.t,r0);tot+=n===undefined?1:n});unseenBadge(tot);
   Array.prototype.forEach.call($('cfil').children,function(b){b.className=b.dataset.f===CF?'on':'';if(b.dataset.f==='unread')b.textContent=nUn?'Unread ('+nUn+')':'Unread'});
   if(!showArch&&arch.length)box.appendChild(row('Archived ('+arch.length+')','Chats you put away',function(){showArch=true;drawInbox()},false,false,null,'🗄'));
   $('nochats').style.display=(act.length||arch.length)?'none':'block'}
@@ -741,10 +757,10 @@ function ttlSet(){cpSync();var t=$('ttl');t.textContent=peer?(peer.avatar?peer.a
 function showChat(){var on=!!peer;$('empty').style.display=on?'none':'block';$('log').style.display=on?'flex':'none';$('comp').style.display=on?'flex':'none';
   var g=!!(peer&&peer.isGroup);['bcall','bvid','bfile','brep','brq'].forEach(function(i){$(i).disabled=!on||(g&&i!=='bcall'&&i!=='bvid'&&i!=='bfile'&&i!=='brep')||(!!BAN&&i!=='brep')});$('bmute').disabled=!on;$('binfo').style.display=g?'inline-block':'none';if(!on||typFor!==peer.id)$('typ').style.display='none';muteUi();ttlSet();xUi();gcBanner();pfShow()}
 function openChat(p){if(!peer||peer.id!==p.id)clearReply();peer=p;msgs=[];reacts={};showChat();
-  sb.from('cc_public').select('avatar,bio').eq('id',p.id).maybeSingle().then(function(r){if(r.data&&peer&&peer.id===p.id){peer.avatar=r.data.avatar;peer.bio=r.data.bio;ttlSet()}}).catch(function(){});$('side').classList.remove('open');$('err').textContent='';markRead(p.id);drawInbox();
+  sb.from('cc_public').select('avatar,bio').eq('id',p.id).maybeSingle().then(function(r){if(r.data&&peer&&peer.id===p.id){peer.avatar=r.data.avatar;peer.bio=r.data.bio;ttlSet()}}).catch(function(){});$('side').classList.remove('open');$('err').textContent='';drawInbox();
   var a=ME.id,b=p.id;
-  sb.from('cc_messages').select('*').or('and(from_id.eq.'+a+',to_id.eq.'+b+'),and(from_id.eq.'+b+',to_id.eq.'+a+')').order('created_at',{ascending:true}).limit(300).then(function(r){
-    if(!peer||peer.id!==p.id)return;msgs=r.data||[];draw();loadReacts();refreshOnline();markSeen();$('txt').focus()})}
+  sb.from('cc_messages').select('*').or('and(from_id.eq.'+a+',to_id.eq.'+b+'),and(from_id.eq.'+b+',to_id.eq.'+a+')').order('created_at',{ascending:false}).limit(300).then(function(r){
+    if(!peer||peer.id!==p.id)return;msgs=(r.data||[]).slice().reverse();draw();loadReacts();refreshOnline();markSeen();$('txt').focus()})}
 /* ---------------- replying to a message (right-click, or press and hold on a phone) ---------------- */
 var replyTo=null;
 function nameFor(m){return m.from_id===ME.id?'You':(peer&&peer.isGroup?(gnames[m.from_id]||'Someone'):(peer&&(peer.display||peer.username))||'Friend')}
@@ -846,7 +862,7 @@ function cpFill(){var s=$('cpsel');s.innerHTML='';cpmap={};
   if(peer)s.value=peer.id}
 function cpSync(){if($('main')&&$('main').classList.contains('cm'))cpFill()}
 function openCp(){if(!call)return;$('main').classList.add('cm');$('cbtn').classList.remove('new');
-  if(!peer)openChat({id:call.peer,username:call.name,display:call.name});else{showChat();draw();markRead(peer.id)}
+  if(!peer)openChat({id:call.peer,username:call.name,display:call.name});else{showChat();draw()}
   cpFill();$('txt').focus()}
 function closeCp(){var m=$('main');if(m)m.classList.remove('cm');var b=$('cbtn');if(b)b.classList.remove('new')}
 $('cbtn').onclick=function(){if($('main').classList.contains('cm'))closeCp();else openCp()};
@@ -873,7 +889,7 @@ function startPoll(){if(pollT)return;pollT=-1;var me=ME.id;
 var pollN=0;
 function refreshThread(){if(!ME||!sb||!peer)return;var p=peer,isG=!!p.isGroup,a=ME.id,b=p.id;
   var cols=xsel?(isG?'id,created_at,pinned_at,edited_at,expires_at,body':'id,created_at,read_at,pinned_at,edited_at,expires_at,body'):'id,created_at';
-  var q=isG?sb.from('cc_group_messages').select(cols).eq('group_id',b).order('id',{ascending:true}).limit(300):sb.from('cc_messages').select(cols).or('and(from_id.eq.'+a+',to_id.eq.'+b+'),and(from_id.eq.'+b+',to_id.eq.'+a+')').order('created_at',{ascending:true}).limit(300);
+  var q=isG?sb.from('cc_group_messages').select(cols).eq('group_id',b).order('id',{ascending:false}).limit(400):sb.from('cc_messages').select(cols).or('and(from_id.eq.'+a+',to_id.eq.'+b+'),and(from_id.eq.'+b+',to_id.eq.'+a+')').order('created_at',{ascending:false}).limit(400);
   Promise.resolve(q).then(function(r){
     if(r.error){if(xsel)xsel=false;return}if(!peer||peer.id!==p.id)return;var by={};(r.data||[]).forEach(function(x){by[x.id]=x});
     var gone=msgs.filter(function(x){return x.id&&!by[x.id]&&Date.now()-new Date(x.created_at)>8000}),chg=false;
@@ -888,7 +904,7 @@ function poll(){if(!ME||!sb)return;xGuard();schedTick();if(pollN%2===0){loadNoti
 function onDM(m){if(!m||m.deleted_at)return;
   if(peer&&!peer.isGroup&&m.from_id===peer.id)typGot(m.from_id);
   var nm=(inbox.filter(function(c){return c.other_id===m.from_id})[0]||{}).display_name||'New message';
-  if(peer&&!peer.isGroup&&m.from_id===peer.id){if(!msgs.some(function(x){return x.id===m.id})){msgs.push(m);draw();if(m.expires_at&&!peer.ttl)loadTtl()}markRead(peer.id);markSeen();if(document.hidden||!document.hasFocus()||mentionsMe(m.body))alertNew(m.from_id,mentionsMe(m.body)?'📣 '+nm+' mentioned you':nm,pretty(m.body)||'📎 file',mentionsMe(m.body))}else alertNew(m.from_id,mentionsMe(m.body)?'📣 '+nm+' mentioned you':nm,pretty(m.body)||(/^audio\//.test(m.file_type||'')?'🎤 Voice message':'📎 file'),mentionsMe(m.body));if(call&&!$('main').classList.contains('cm'))$('cbtn').classList.add('new');loadInbox()}
+  if(peer&&!peer.isGroup&&m.from_id===peer.id){if(!msgs.some(function(x){return x.id===m.id})){msgs.push(m);draw();if(m.expires_at&&!peer.ttl)loadTtl()}markSeen();if(document.hidden||!document.hasFocus()||mentionsMe(m.body))alertNew(m.from_id,mentionsMe(m.body)?'📣 '+nm+' mentioned you':nm,pretty(m.body)||'📎 file',mentionsMe(m.body))}else alertNew(m.from_id,mentionsMe(m.body)?'📣 '+nm+' mentioned you':nm,pretty(m.body)||(/^audio\//.test(m.file_type||'')?'🎤 Voice message':'📎 file'),mentionsMe(m.body));if(call&&!$('main').classList.contains('cm'))$('cbtn').classList.add('new');loadInbox()}
 /* ---------------- calls (no codes: signals go through the database) ---------------- */
 var pc=null,dcall=null,sender=null,vsender=null,vstream=null,call=null,camOn=false,muted=false,remCam=false,ringT=null,scrOn=false,scrStream=null;
 var remoteAudio=new Audio();remoteAudio.autoplay=true;
@@ -982,7 +998,7 @@ $('rps').onclick=function(){var why=$('rpr').value.trim();if(!rpSel){$('rpe').te
 var notifs=[],nfMax=-1;
 function nfName(n){return n.from_name||gnames[n.from_id]||'Someone'}
 function nfGroupName(id){var g=groups.filter(function(x){return String(x.id)===String(id)})[0];return g?g.name:'a group'}
-function nfBadge(){var n=notifs.filter(function(x){return !x.seen}).length,e=$('ncnt');$('tchats').dataset.n=n?String(n):'';e.textContent=n?String(n):'';e.style.display=n?'inline-block':'none'}
+function nfBadge(){var n=notifs.filter(function(x){return !x.seen}).length,e=$('ncnt');e.textContent=n?String(n):'';e.style.display=n?'inline-block':'none'}
 function loadNotifs(){if(!ME||!sb)return;Promise.resolve(sb.rpc('cc_my_notifs',{p_limit:50})).then(function(r){if(r.error||!Array.isArray(r.data))return;
   var L=r.data,fresh=nfMax<0?[]:L.filter(function(n){return n.id>nfMax});L.forEach(function(n){if(n.id>nfMax)nfMax=n.id});if(nfMax<0)nfMax=0;
   var need=L.some(function(n){return n.kind==='gcall'&&!groups.some(function(g){return String(g.id)===String(n.group_id)})});
@@ -1433,13 +1449,13 @@ function rxNode(m){var L=reacts[scopeOf()+m.id]||[];if(!L.length)return null;var
 /* groups */
 function loadGroups(){if(!ME||!sb)return Promise.resolve();return Promise.resolve(sb.rpc('cc_my_groups')).then(function(r){if(r.error){return}groups=(r.data||[]).slice();drawInbox();annLoad();
   if(peer&&peer.isGroup){var g=groups.filter(function(x){return x.id===peer.id})[0];if(!g){peer=null;msgs=[];showChat()}else{peer.display=g.name;peer.owner=g.is_owner;peer.bio=g.member_count+' members';ttlSet()}}}).catch(function(){})}
-function openGroup(g){clearReply();peer={id:g.id,isGroup:true,display:g.name,username:g.name,avatar:'👥',owner:g.is_owner,bio:g.member_count+' members'};msgs=[];reacts={};showChat();$('side').classList.remove('open');$('err').textContent='';markRead(g.id);drawInbox();var gid=g.id;
+function openGroup(g){clearReply();peer={id:g.id,isGroup:true,display:g.name,username:g.name,avatar:'👥',owner:g.is_owner,bio:g.member_count+' members'};msgs=[];reacts={};showChat();$('side').classList.remove('open');$('err').textContent='';drawInbox();var gid=g.id;
   Promise.resolve(sb.rpc('cc_group_members_list',{p_group:gid})).then(function(r){(r.data||[]).forEach(function(u){gnames[u.user_id]=u.display_name||u.username;gusers[u.user_id]=u.username||''});if(peer&&peer.id===gid){peer.mids=(r.data||[]).map(function(u){return u.user_id});grpOnline()}}).catch(function(){});
-  Promise.resolve(sb.from('cc_group_messages').select('*').eq('group_id',gid).order('id',{ascending:true}).limit(300)).then(function(r){if(!peer||peer.id!==gid)return;msgs=r.data||[];draw();loadReacts();$('txt').focus()}).catch(function(){})}
+  Promise.resolve(sb.from('cc_group_messages').select('*').eq('group_id',gid).order('id',{ascending:false}).limit(300)).then(function(r){if(!peer||peer.id!==gid)return;msgs=(r.data||[]).slice().reverse();draw();loadReacts();$('txt').focus()}).catch(function(){})}
 function gotGMsg(m){if(!m||seenG[m.id])return;seenG[m.id]=1;if(m.id>lastGMsg)lastGMsg=m.id;if(m.deleted_at||blocked[m.from_id])return;
   if(peer&&peer.isGroup&&peer.id===m.group_id&&m.from_id!==ME.id)typGot(m.from_id);
   var g=groups.filter(function(x){return x.id===m.group_id})[0];if(!g){loadGroups();return}if(m.from_id===ME.id){return}
-  var open=peer&&peer.isGroup&&peer.id===m.group_id;if(open){if(!msgs.some(function(x){return x.id===m.id})){msgs.push(m);draw();markRead(peer.id);if(m.expires_at&&!peer.ttl)loadTtl()}if(document.hidden||mentionsMe(m.body))alertNew(g.id,mentionsMe(m.body)?'📣 '+g.name+' - you were mentioned':g.name,pretty(m.body),mentionsMe(m.body))}
+  var open=peer&&peer.isGroup&&peer.id===m.group_id;if(open){if(!msgs.some(function(x){return x.id===m.id})){msgs.push(m);draw();if(m.expires_at&&!peer.ttl)loadTtl()}if(document.hidden||mentionsMe(m.body))alertNew(g.id,mentionsMe(m.body)?'📣 '+g.name+' - you were mentioned':g.name,pretty(m.body),mentionsMe(m.body))}
   else alertNew(g.id,mentionsMe(m.body)?'📣 '+g.name+' - you were mentioned':g.name,(gnames[m.from_id]?gnames[m.from_id]+': ':'')+pretty(m.body),mentionsMe(m.body));loadGroups()}
 function topGId(){return Promise.resolve(sb.from('cc_group_messages').select('id').order('id',{ascending:false}).limit(1)).then(function(r){return (r.data&&r.data[0]&&r.data[0].id)||0}).catch(function(){return 0})}
 /* new group window */
@@ -1804,8 +1820,8 @@ function loadReports(){var box=$('replist');box.innerHTML='<p class="hint">Loadi
         btn('Ban '+(nm[x.about_id]||'user')+'...',function(){openBan({id:x.about_id,name:nm[x.about_id]||'this user'})});
         box.appendChild(d)})})})}
 function viewConv(a,b,title){peer=null;showChat();$('empty').style.display='none';$('ttl').textContent='👁 '+title;$('log').style.display='flex';$('comp').style.display='none';
-  sb.from('cc_messages').select('*').or('and(from_id.eq.'+a+',to_id.eq.'+b+'),and(from_id.eq.'+b+',to_id.eq.'+a+')').order('created_at',{ascending:true}).limit(300).then(function(r){
-    var log=$('log');log.innerHTML='';(r.data||[]).forEach(function(m){var d=document.createElement('div');d.className='m';d.style.alignSelf='stretch';d.style.maxWidth='100%';
+  sb.from('cc_messages').select('*').or('and(from_id.eq.'+a+',to_id.eq.'+b+'),and(from_id.eq.'+b+',to_id.eq.'+a+')').order('created_at',{ascending:false}).limit(300).then(function(r){
+    var log=$('log');log.innerHTML='';(r.data||[]).slice().reverse().forEach(function(m){var d=document.createElement('div');d.className='m';d.style.alignSelf='stretch';d.style.maxWidth='100%';
       var t=document.createElement('div');t.textContent=(m.deleted_at?'[deleted] ':'')+(m.body||('📎 '+m.file_name));d.appendChild(t);
       var b2=document.createElement('button');b2.textContent='Delete';b2.style.cssText='margin-top:4px;font-size:12px;background:#0003;color:inherit;border:1px solid var(--bd);border-radius:8px;padding:3px 8px';b2.onclick=function(){sb.rpc('cc_admin_delete_msg',{p_id:m.id}).then(function(){viewConv(a,b,title)})};d.appendChild(b2);log.appendChild(d)})})}
 

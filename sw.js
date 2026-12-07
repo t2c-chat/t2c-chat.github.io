@@ -1,6 +1,6 @@
 /* T2C service worker: lets the app open from the home screen, and show the last page if you are offline.
    It only touches this site's own files, never the chat service. */
-var CACHE = 't2c-v65';
+var CACHE = 't2c-v66';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
