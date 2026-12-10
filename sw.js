@@ -1,17 +1,37 @@
 /* T2C service worker: lets the app open from the home screen, and show the last page if you are offline.
    It only touches this site's own files, never the chat service. */
-var CACHE = 't2c-v66';
+var CACHE = 't2c-v68';
+var MEDIA = 't2c-media'; /* pictures and files from chat, kept so a reload does not download them again */
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return k !== CACHE && k !== MEDIA; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  /* chat pictures and files: the link changes every time but the file never does, so remember it by its path */
+  if (url.origin !== self.location.origin) {
+    if (/\.supabase\.co$/.test(url.hostname) && /^\/storage\/v1\/object\/(sign|public|authenticated)\//.test(url.pathname) && !req.headers.get('range')) {
+      var key = new Request(url.origin + url.pathname);
+      e.respondWith(caches.open(MEDIA).then(function (c) {
+        return c.match(key).then(function (hit) {
+          if (hit) return hit;
+          return fetch(req.url, { mode: 'cors', credentials: 'omit' }).then(function (res) {
+            if (res && res.ok) {
+              c.put(key, res.clone()).then(function () { return c.keys(); }).then(function (ks) {
+                if (ks.length > 300) return c.delete(ks[0]);
+              }).catch(function () {});
+            }
+            return res;
+          }).catch(function () { return fetch(req); });
+        });
+      }).catch(function () { return fetch(req); }));
+    }
+    return;
+  }
   e.respondWith(
     fetch(req).then(function (res) {
       if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
