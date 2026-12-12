@@ -1,6 +1,6 @@
 /* T2C service worker: lets the app open from the home screen, and show the last page if you are offline.
    It only touches this site's own files, never the chat service. */
-var CACHE = 't2c-v72';
+var CACHE = 't2c-v74';
 var MEDIA = 't2c-media'; /* pictures and files from chat, kept so a reload does not download them again */
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
