@@ -1,11 +1,11 @@
 /* T2C service worker: lets the app open from the home screen, and show the last page if you are offline.
    It only touches this site's own files, never the chat service. */
-var CACHE = 't2c-v87';
+var CACHE = 't2c-v89';
 var MEDIA = 't2c-media'; /* pictures and files from chat, kept so a reload does not download them again */
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== CACHE && k !== MEDIA; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return k !== CACHE && k !== MEDIA && k.indexOf('transformers') !== 0; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener('fetch', function (e) {
