@@ -288,7 +288,7 @@ body.dnd #stgb::after{content:' 🌙'}
 #tkp.on{display:flex}
 @media(max-width:700px){#tkp{right:0;left:0;bottom:0;width:100%;height:80vh;border-radius:16px 16px 0 0}}
 #tkh{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--bd)}
-#tkh b{font-size:15px}#tks{flex:1;font-size:12px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tkh b{font-size:15px}.tkdot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#e53935;margin-right:6px;vertical-align:middle;animation:tkpl 1s infinite}@keyframes tkpl{50%{opacity:.3}}.tkth{opacity:.65;font-style:italic}#tks{flex:1;font-size:12px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #tkm{flex:1;overflow:auto;padding:10px;display:flex;flex-direction:column;gap:8px}
 .tkb{max-width:88%;padding:8px 12px;border-radius:14px;background:var(--p2);font-size:14px;line-height:1.4;white-space:pre-wrap;word-break:break-word}
 .tkb.u{align-self:flex-end;background:var(--ac)}
@@ -310,7 +310,7 @@ body.dnd #stgb::after{content:' 🌙'}
 </style><script>try{if(localStorage.getItem('t2c_fid'))document.documentElement.className+=' fidon'}catch(e){}</script></head><body>
 <div id="app">
 <aside id="side">
- <div id="me"><div class="av" id="av" title="Change your profile picture">?</div><div id="mn"><b id="mdisp">-</b><span id="muser">@</span><span id="strk" style="display:none;font-size:11px;margin-left:6px"></span><span id="mver" style="display:block;font-size:10px;opacity:.65">version 93</span></div><div id="mbt"><button class="sm" data-l="Games" id="sgb" title="Solo games to play by yourself">🕹</button><button class="sm" data-l="Safe" id="safeb" title="My safe (saved passwords)">🔐</button><button class="sm" data-l="Badges" id="bdgb" title="My streak and badges">🏅</button><button class="sm" data-l="Puter" id="tkb" title="Puter: ask me anything (say hey Puter)">🤖</button><button class="sm" data-l="Settings" id="stgb" title="Settings (colours, sounds)">⚙️</button><button class="sm" data-l="Log out" id="outb" title="Log out">🚪</button><button class="sm" data-l="Shield" id="shdb" title="Admin shield: data usage, group chats and messages" style="display:none">🛡</button></div></div>
+ <div id="me"><div class="av" id="av" title="Change your profile picture">?</div><div id="mn"><b id="mdisp">-</b><span id="muser">@</span><span id="strk" style="display:none;font-size:11px;margin-left:6px"></span><span id="mver" style="display:block;font-size:10px;opacity:.65">version 94</span></div><div id="mbt"><button class="sm" data-l="Games" id="sgb" title="Solo games to play by yourself">🕹</button><button class="sm" data-l="Safe" id="safeb" title="My safe (saved passwords)">🔐</button><button class="sm" data-l="Badges" id="bdgb" title="My streak and badges">🏅</button><button class="sm" data-l="Puter" id="tkb" title="Puter: ask me anything (say hey Puter)">🤖</button><button class="sm" data-l="Settings" id="stgb" title="Settings (colours, sounds)">⚙️</button><button class="sm" data-l="Log out" id="outb" title="Log out">🚪</button><button class="sm" data-l="Shield" id="shdb" title="Admin shield: data usage, group chats and messages" style="display:none">🛡</button></div></div>
  <div id="tabs"><button id="tchats" class="on">Chats</button><button id="tpeople">People</button><button id="tposts">📸 Posts</button><button id="tpin">📌 Pinned</button><button id="tadm" style="display:none">Admin</button></div>
  <div class="pane" id="pchats"><div id="bdbar"></div><div style="padding:10px 14px 0"><input id="gsq" placeholder="🔍 Search all your chats" autocomplete="off" style="width:100%;margin-bottom:8px"><div id="gres" style="display:none"></div></div><div id="chrow"><button id="newgrp" type="button" class="big alt">👥 New group</button><button class="big alt" id="nbtn" type="button" title="Missed calls">🔔 Missed calls<span id="ncnt" style="display:none"></span></button></div><div id="cfil"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="unread">Unread</button><button type="button" data-f="groups">Groups</button><button type="button" data-f="dms">People</button></div><p class="hint" id="nochats">No chats yet. Open the People tab and search for a friend's username.</p><div id="chatlist"></div></div>
  <div class="pane" id="ppin" style="display:none"><div id="pfil"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="pin">📌 Pinned</button><button type="button" data-f="star">⭐ Starred</button></div><div id="pinl" style="padding:10px 14px"><div id="pinp"></div><div id="pins"></div></div></div>
@@ -431,7 +431,7 @@ body.dnd #stgb::after{content:' 🌙'}
 <div id="gbox" style="display:none;margin-top:10px"><button class="big alt" id="gbtn" type="button">👤 Continue as guest</button><div id="gform" style="display:none"><label>Your name (what friends see)<input id="gname" maxlength="20" placeholder="Your name" autocomplete="off"></label><button class="big" id="ggo" type="button" style="margin-top:8px">Enter T2C as a guest</button><p style="font-size:12px;color:var(--mu);margin:6px 0 0">No username or password. You get a guest code that saves your account, so you can come back to it any time.</p></div></div>
 <p style="text-align:center;font-size:13px;margin:8px 0 0" id="lfwrap"><a href="#" id="lforgot">🔑 Ask admin for password</a></p>
 <div id="gcbox" style="text-align:center;font-size:13px;margin:6px 0 0"><button class="big" id="gcont" type="button" style="display:none;margin-bottom:8px">Continue as my guest account</button><a href="#" id="gcl">Have a guest code?</a><div id="gcf" style="display:none;text-align:left"><label>Your guest code<input id="gcin" maxlength="80" autocapitalize="off" autocomplete="off" placeholder="guest_xxxxxxxx.xxxxxxxxxxxx"></label><button class="big" id="gcgo" type="button" style="margin-top:8px">Log in with my guest code</button></div></div>
-<p style="text-align:center;font-size:11px;color:var(--mu);margin:10px 0 0">version 93 · <a href="#" id="hwl" style="color:var(--hi)">How to use T2C</a> · <a href="#" id="lcfg" style="color:var(--hi)">server settings</a></p><p style="text-align:center;font-size:13px;margin:6px 0 0"><a href="#" id="lswap">New here? Create an account</a></p></div></div>
+<p style="text-align:center;font-size:11px;color:var(--mu);margin:10px 0 0">version 94 · <a href="#" id="hwl" style="color:var(--hi)">How to use T2C</a> · <a href="#" id="lcfg" style="color:var(--hi)">server settings</a></p><p style="text-align:center;font-size:13px;margin:6px 0 0"><a href="#" id="lswap">New here? Create an account</a></p></div></div>
 <div id="setup" style="display:none;position:fixed;inset:0;background:var(--bg);z-index:90;align-items:center;justify-content:center;padding:14px;overflow:auto"><div style="background:var(--p);border:1px solid var(--bd);border-radius:16px;padding:20px;width:min(440px,100%)">
 <h2 style="margin:0 0 6px">Connect your chat server</h2><p style="margin:0 0 8px;font-size:13px;color:var(--mu)">Open your <b>chat Supabase project</b> &rarr; <b>Project Settings</b> (gear) &rarr; <b>API</b>. Copy the <b>Project URL</b> and the <b>anon public</b> key (the one that starts with <code>eyJ</code>) and paste them here. You only do this once.</p>
 <label style="display:block;font-size:12px;font-weight:700;color:var(--mu);margin-top:8px">Project URL<input id="cfu" placeholder="https://xxxxxxxx.supabase.co" autocapitalize="off" autocomplete="off" style="display:block;width:100%;margin-top:3px"></label>
@@ -920,12 +920,15 @@ var TK={rec:null,mode:'',t0:0,fails:0,hold:0,act:false,actT:0,speaking:false,one
 function tkSR(){return window.SpeechRecognition||window.webkitSpeechRecognition}
 function tkSnd(){return lsGet('t2c_tksnd','1')!=='0'}
 function tkOn(){return lsGet('t2c_tkw','0')==='1'}
-function tkStatus(){var e=$('tks');if(!e)return;e.textContent=TK.one?'● Listening...':TK.act?'● Listening for your questions':(tkOn()&&TK.rec?'Say "hey Puter"':'')}
+function tkStatus(){var e=$('tks');if(!e)return;var on=TK.one||TK.act,t=TK.one?'Listening...':TK.act?'Listening for your questions':(tkOn()&&TK.rec?'Say "hey Puter"':'');
+  if(e.dataset.t===t+(on?'1':'0'))return;e.dataset.t=t+(on?'1':'0');e.textContent='';if(on){var d=document.createElement('i');d.className='tkdot';e.appendChild(d)}e.appendChild(document.createTextNode(t))}
 /* --- panel --- */
 function tkOpen(){$('tkp').classList.add('on');if(tkAiOn())tkPuterLoad().catch(function(){});if(!TK.inited){TK.inited=true;tkBot('Hi! I am Puter, a quick helper. I am not Claude. I can tell the time, do maths and conversions, check the weather, set timers, tell jokes, help with T2C and look things up online. If Smart answers is on in Settings, I ask an AI (Gemini, through Puter) for everything else. What do you want to know?',tkMenu(),true)}tkStatus();setTimeout(function(){try{$('tki').focus()}catch(e){}},50)}
 function tkClose(){$('tkp').classList.remove('on');tkEnd(false);try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}tkStopAudio();TK.speaking=false;if(TK.one)tkRecStop()}
 function tkScroll(){var m=$('tkm');m.scrollTop=m.scrollHeight}
-function tkAdd(cls,text){var d=document.createElement('div');d.className='tkb '+cls;d.textContent=text;$('tkm').appendChild(d);tkScroll();return d}
+function tkThinkOff(){if(TK.thk){try{TK.thk.remove()}catch(e){}TK.thk=null}}
+function tkThink(){if(TK.thk)return;var d=document.createElement('div');d.className='tkb b tkth';d.textContent='Thinking...';$('tkm').appendChild(d);TK.thk=d;tkScroll()}
+function tkAdd(cls,text){if(/(?:^|\s)b$/.test(cls))tkThinkOff();var d=document.createElement('div');d.className='tkb '+cls;d.textContent=text;$('tkm').appendChild(d);tkScroll();return d}
 function tkChips(list){var c=$('tkc');c.innerHTML='';(list||[]).forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x.l;b.onclick=function(){if(x.fn){x.fn();return}if(x.url){window.open(x.url,'_blank','noopener');return}tkHandle(x.q||x.l,false)};c.appendChild(b)});tkScroll()}
 function tkBot(text,chips,quiet,link){var d=tkAdd('b',text);if(link){var a=document.createElement('a');a.href=link.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' '+link.t;a.style.color='var(--hi)';d.appendChild(a)}tkChips(chips);if(!quiet&&TK.voiceQ&&tkSnd())tkSpeak(text);return d}
 function tkMenu(){return[{l:'🕐 Time',q:'what time is it'},{l:'🌦 Weather',q:'weather'},{l:'🧮 Maths',q:'maths'},{l:'🔁 Convert',q:'convert'},{l:'🔎 Look something up',q:'look something up'},{l:'😄 Joke',q:'tell me a joke'},{l:'🎲 Pick for me',q:'pick for me'},{l:'⏱ Timer',q:'timer'},{l:'📱 Help with T2C',q:'help with t2c'},{l:'💬 Chat commands',q:'chat commands'}]}
@@ -1220,7 +1223,7 @@ function tkHandle(raw,viaVoice){raw=String(raw||'').trim();if(!raw)return;
 function tkHost(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}}
 function tkWebFn(q){if(TK.noFn||typeof sb==='undefined'||!sb||!sb.functions)return Promise.reject('nofn');
   var key='w:'+q;if(TK.cache[key])return Promise.resolve(TK.cache[key]);
-  var t;return Promise.race([sb.functions.invoke('talkie-search',{body:{q:q}}),new Promise(function(_,rej){t=setTimeout(function(){rej('timeout')},15000)})]).then(function(r){clearTimeout(t);
+  var t;return Promise.race([sb.functions.invoke('talkie-search',{body:{q:q}}),new Promise(function(_,rej){t=setTimeout(function(){rej('timeout')},9000)})]).then(function(r){clearTimeout(t);
     var st=r&&r.error&&r.error.context&&r.error.context.status;
     if(r&&r.error){if(st===404||st===503||st===401)TK.noFn=st;throw 'fn'}
     var d=r&&r.data;if(!d||d.error){if(d&&d.error==='no key')TK.noFn=503;throw 'fn'}TK.cache[key]=d;return d})}
@@ -1230,7 +1233,7 @@ function tkShowWeb(d,q){var res=(d.results||[]).filter(function(x){return x&&x.u
   var chips=res.slice(0,3).map(function(x){var t=String(x.title||tkHost(x.url));return{l:'🌐 '+tkHost(x.url)+': '+(t.length>28?t.slice(0,28)+'...':t),url:x.url}});chips.push(tkWebChip(q));
   tkBot(tkShort(tx,600),chips)}
 /* --- Smart answers: Puter AI (Gemini, never Claude). Only loaded after it is turned on in Settings. --- */
-var TKAIM=['google/gemini-3.1-pro-preview','gemini-3.5-flash-lite',''];
+var TKAIM=['gemini-3.5-flash-lite','google/gemini-3.1-pro-preview',''];
 var TKAISYS='You are Puter, a quick friendly helper inside the T2C chat app. Answer the question directly and correctly, like a helpful assistant. Use plain text only: no markdown, no bullet symbols, no headings. Keep it short (1 to 4 sentences) unless the person asks you to explain in detail. Do not change the subject, and do not mention movies or TV shows unless the question is about them. If you are not sure, say so.';
 function tkAiSys(){var d=new Date(),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}return TKAISYS+' Today is '+d.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'})+' and the local time is '+d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})+(tz?' ('+tz+')':'')+'. Use this for any question about the date, day, month, year or how long ago or until something is, and never say it is an earlier year. Your own knowledge may be out of date, so for recent events or anything that may have changed, say you may not know the latest instead of guessing.'}
 function tkAiOn(){return lsGet('t2c_tkai','0')==='1'}
@@ -1242,11 +1245,11 @@ function tkAiConnect(){var q=TK.lastAI;tkPuterLoad().then(function(){return pute
 function tkAiUi(){var cb=$('tkai'),b=$('tkaib'),n=$('tkain');if(!cb)return;cb.checked=tkAiOn();var sg=tkAiSigned();if(b){b.style.display=tkAiOn()?'':'none';b.textContent=sg?'Sign out of Puter':'🔗 Sign in to Puter now (optional)'}
   if(n)n.textContent=tkAiOn()?(sg?'Signed in to Puter. Puter asks Gemini for questions it cannot answer itself.':'Not signed in to Puter yet. It asks the first time you use it, or press the button now.'):''}
 function tkAiAsk(raw,i){var model=TKAIM[i];var msgs=[{role:'system',content:tkAiSys()}].concat((TK.hist||[]).slice(-6)).concat([{role:'user',content:raw}]);
-  var t;return Promise.race([puter.ai.chat(msgs,model?{model:model}:{}),new Promise(function(_,rej){t=setTimeout(function(){rej('timeout')},30000)})]).then(function(r){clearTimeout(t);var x=tkAiText(r).trim();if(!x)throw 'empty';return x},function(e){clearTimeout(t);var es='';try{es=typeof e==='string'?e:JSON.stringify(e)+' '+((e&&e.message)||'')}catch(z){}
+  var t;return Promise.race([puter.ai.chat(msgs,model?{model:model}:{}),new Promise(function(_,rej){t=setTimeout(function(){rej('timeout')},i===0?15000:30000)})]).then(function(r){clearTimeout(t);var x=tkAiText(r).trim();if(!x)throw 'empty';return x},function(e){clearTimeout(t);var es='';try{es=typeof e==='string'?e:JSON.stringify(e)+' '+((e&&e.message)||'')}catch(z){}
     if(/auth|sign.?in|token|balance|credit|insufficient|quota|limit|allowance|payment/i.test(es)){var er=new Error('stop');er.why=/auth|sign.?in|token/i.test(es)?'auth':'quota';throw er}
     if(i+1<TKAIM.length)return tkAiAsk(raw,i+1);throw e})}
 function tkAnswer(raw,q){if(!tkAiOn()||TK.aiOff){tkSearch(q);return}
-  TK.busy++;TK.lastAI=raw;var done=function(){TK.busy--;TK.actT=Date.now()};
+  TK.busy++;TK.lastAI=raw;tkThink();var done=function(){TK.busy--;TK.actT=Date.now();tkThinkOff()};
   tkPuterLoad().then(function(){
     return tkAiAsk(raw,0).then(function(x){TK.hist=(TK.hist||[]).concat([{role:'user',content:raw},{role:'assistant',content:x}]).slice(-8);tkBot(tkShort(x,900),[tkWebChip(q),{l:'📋 Menu',q:'menu'}])},function(e){
       if(e&&e.why==='quota'){tkAdd('b','(Puter AI has run out of free allowance, so I searched the web instead.)')}
@@ -1256,9 +1259,9 @@ function tkAnswer(raw,q){if(!tkAiOn()||TK.aiOff){tkSearch(q);return}
   },function(){tkAdd('b','(I could not reach Puter AI, so I searched the web instead.)');tkSearch(q)}).then(done,done)}
 function tkSearch(q){var term=String(q).replace(/^(?:who is|who was|who are|what is|what are|what was|what were|what's|whats|where is|where are|when is|when was|when did|tell me about|tell me|explain|search for|search|look up|look for|google|find|information on|info on|about|how tall is|how old is|how big is|how far is|why is|why do|why does|how does|how do)\s+/,'').replace(/\?+$/,'').trim();if(!term)term=String(q);
   if(term.length<2){tkBot('Tell me a bit more.',tkMenu());return}
-  var shown=term;TK.busy++;
-  var fall=function(why){return tkLookup(term).then(function(r){if(why==='fn'&&TK.noFn&&!TK.noted){TK.noted=1;tkAdd('b',TK.noFn===401?'(Web search needs you to be signed in, so I used Wikipedia.)':'(Full web search is not set up yet, so I used Wikipedia and DuckDuckGo.)')}tkShow(r,shown)})};
-  tkWebFn(term).then(function(d){tkShowWeb(d,shown)},function(e){return fall(e)}).catch(function(){tkNetErr(shown)}).then(function(){TK.busy--;TK.actT=Date.now()})}
+  var shown=term;TK.busy++;tkThink();var pre=tkLookup(term);pre.catch(function(){});
+  var fall=function(why){return pre.then(function(r){if(why==='fn'&&TK.noFn&&!TK.noted){TK.noted=1;tkAdd('b',TK.noFn===401?'(Web search needs you to be signed in, so I used Wikipedia.)':'(Full web search is not set up yet, so I used Wikipedia and DuckDuckGo.)')}tkShow(r,shown)})};
+  tkWebFn(term).then(function(d){tkShowWeb(d,shown)},function(e){return fall(e)}).catch(function(){tkNetErr(shown)}).then(function(){TK.busy--;TK.actT=Date.now();tkThinkOff()})}
 /* --- wiring --- */
 $('tkb').onclick=function(){if($('tkp').classList.contains('on'))tkClose();else tkOpen()};
 $('tkx').onclick=tkClose;
